@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Local databases / knowledge bases
+**/chroma_db/
+*.db
+
+# OS noise
+.DS_Store
